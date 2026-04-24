@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina - Premium Electronics</title>
+    <meta name="description" content="Browse and shop premium electronics with seamless experience.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">Lumina.</a>
+            <nav class="nav-links">
+                <a href="#products">Shop</a>
+                <a href="#about">About</a>
+            </nav>
+            <div class="search-container">
+                <input type="text" id="search-input" placeholder="Search products..." class="search-input">
+            </div>
+            <div class="cart-icon" id="cart-icon">
+                🛒 Cart (<span id="cart-count">0</span>)
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-content">
+                <h1>Elevate Your Tech Everyday</h1>
+                <p>Discover our curated collection of premium electronics designed to make your life sound better, look sharper, and feel phenomenal.</p>
+                <a href="#products" class="btn btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <section id="products" class="products-section container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Explore our best-selling tech essentials.</p>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products will be injected by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container text-center">
+            <p>&copy; 2026 Lumina. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="modal-overlay" id="cart-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Your Shopping Cart</h2>
+                <button class="close-btn" id="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be injected here -->
+            </div>
+            <div class="cart-summary">
+                <div class="total-row">
+                    <span>Total:</span>
+                    <span id="cart-total">$0.00</span>
+                </div>
+                <button class="btn btn-primary w-100" id="checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-content checkout-modal-content">
+            <div class="modal-header">
+                <h2>Checkout</h2>
+                <button class="close-btn" id="close-checkout">&times;</button>
+            </div>
+            <div class="checkout-layout">
+                <form id="checkout-form" class="checkout-form">
+                    <h3 class="checkout-section-title">Shipping Details</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="address">Shipping Address</label>
+                        <textarea id="address" rows="3" required placeholder="123 Main St, City"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">Place Order</button>
+                </form>
+                <div class="checkout-summary">
+                    <h3 class="checkout-section-title">Order Summary</h3>
+                    <div id="checkout-items" class="checkout-items-list">
+                        <!-- Items injected here -->
+                    </div>
+                    <div class="total-row mt-3" style="border-top: 1px solid var(--border-color); padding-top: 1rem;">
+                        <span>Total:</span>
+                        <span id="checkout-total-display">$0.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal-content text-center">
+            <h2 class="text-success">Order Placed Successfully!</h2>
+            <p>Thank you for shopping with Lumina. Your order is being processed.</p>
+            <button class="btn btn-primary mt-2" id="close-success">Keep Shopping</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
