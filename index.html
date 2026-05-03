@@ -1,20 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lumina - Premium Electronics</title>
-    <meta name="description" content="Browse and shop premium electronics with seamless experience.">
+    <title> shari shari stationary - Premium Desi Essentials</title>
+    <meta name="description" content="Browse and shop premium Indian goods with a seamless experience.">
     <link rel="stylesheet" href="styles.css">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+    <div class="interactive-bg" id="interactive-bg">
+        <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=150&h=150&fit=crop"
+            class="floating-pic pic-1" data-speed="3" alt="Colored Pencils">
+        <img src="https://images.unsplash.com/photo-1586075010923-2dd4570fb338?w=150&h=150&fit=crop"
+            class="floating-pic pic-2" data-speed="-2" alt="Paperclips">
+        <img src="https://images.unsplash.com/photo-1568205612837-017257d2310a?w=150&h=150&fit=crop"
+            class="floating-pic pic-3" data-speed="4" alt="Markers">
+        <img src="https://images.unsplash.com/photo-1583468982228-19f19164aee2?w=150&h=150&fit=crop"
+            class="floating-pic pic-4" data-speed="-3" alt="Scissors and Ruler">
+        <img src="https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=150&h=150&fit=crop"
+            class="floating-pic pic-5" data-speed="2" alt="Notebook and Pen">
+    </div>
     <header class="navbar">
         <div class="container nav-content">
-            <a href="#" class="logo">Lumina.</a>
+            <a href="#" class="logo">shari shari stationary.</a>
             <nav class="nav-links">
                 <a href="#products">Shop</a>
                 <a href="#about">About</a>
+                <a href="login.html" id="auth-link">Login</a>
             </nav>
             <div class="search-container">
                 <input type="text" id="search-input" placeholder="Search products..." class="search-input">
@@ -28,8 +47,13 @@
     <main>
         <section class="hero">
             <div class="container hero-content">
-                <h1>Elevate Your Tech Everyday</h1>
-                <p>Discover our curated collection of premium electronics designed to make your life sound better, look sharper, and feel phenomenal.</p>
+                <h1>Discover Premium Indian Student Essentials</h1>
+                <p>At Shari Shari Stationery, we’re redefining how you shop for stationery. Our platform combines
+                    simplicity, speed, and smart design to deliver a seamless shopping experience.
+
+                    From everyday essentials to creative tools, we bring everything you need into one place. Powered by
+                    real-time technology, our goal is to make your shopping experience smooth, efficient, and enjoyable
+                </p>
                 <a href="#products" class="btn btn-primary">Shop Now</a>
             </div>
         </section>
@@ -47,7 +71,7 @@
 
     <footer class="footer">
         <div class="container text-center">
-            <p>&copy; 2026 Lumina. All rights reserved.</p>
+            <p>&copy; 2026 shari shari stationary. All rights reserved.</p>
         </div>
     </footer>
 
@@ -64,7 +88,7 @@
             <div class="cart-summary">
                 <div class="total-row">
                     <span>Total:</span>
-                    <span id="cart-total">$0.00</span>
+                    <span id="cart-total">₹0.00</span>
                 </div>
                 <button class="btn btn-primary w-100" id="checkout-btn">Proceed to Checkout</button>
             </div>
@@ -91,9 +115,19 @@
                     </div>
                     <div class="form-group">
                         <label for="address">Shipping Address</label>
-                        <textarea id="address" rows="3" required placeholder="123 Main St, City"></textarea>
+                        <textarea id="address" rows="3" required
+                            placeholder="Flat 42, MG Road, Mumbai, Maharashtra 400001"></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary w-100">Place Order</button>
+                    <div class="form-group">
+                        <label for="payment">Payment Method</label>
+                        <select id="payment" required
+                            style="width: 100%; padding: 0.8rem; background: var(--bg-color); border: 1px solid var(--border-color); border-radius: 8px; color: var(--text-main); font-family: inherit; font-size: 1rem;">
+                            <option value="upi">UPI (GPay, PhonePe, Paytm)</option>
+                            <option value="credit">Credit/Debit/Net Banking</option>
+                            <option value="cod">Cash on Delivery</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 mt-2">Place Order</button>
                 </form>
                 <div class="checkout-summary">
                     <h3 class="checkout-section-title">Order Summary</h3>
@@ -102,7 +136,7 @@
                     </div>
                     <div class="total-row mt-3" style="border-top: 1px solid var(--border-color); padding-top: 1rem;">
                         <span>Total:</span>
-                        <span id="checkout-total-display">$0.00</span>
+                        <span id="checkout-total-display">₹0.00</span>
                     </div>
                 </div>
             </div>
@@ -113,11 +147,12 @@
     <div class="modal-overlay" id="success-modal">
         <div class="modal-content text-center">
             <h2 class="text-success">Order Placed Successfully!</h2>
-            <p>Thank you for shopping with Lumina. Your order is being processed.</p>
+            <p>Thank you for shopping with shari shari stationary. Your order is being processed.</p>
             <button class="btn btn-primary mt-2" id="close-success">Keep Shopping</button>
         </div>
     </div>
 
-    <script src="app.js"></script>
+    <script type="module" src="app.js"></script>
 </body>
+
 </html>
